@@ -1,0 +1,170 @@
+/* ======================================
+   ESTILOS GENERALES
+====================================== */
+
+body {
+    
+    background-image: url("../img/sitio-construccion-al-atardecer_23-2152006125.avif");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-attachment: fixed;
+
+    background-repeat: no-repeat;
+
+    font-family: Arial, sans-serif;
+
+}
+/* ======================================
+    NAVBAR PERSONALIZADA
+====================================== */
+.navbar-personalizado {
+    background: linear-gradient(90deg,#32588f,#1a1450)
+}
+
+/* ======================================
+   TITULO PRINCIPAL
+====================================== */
+
+header h1 {
+
+    color: #212529;
+    font-weight: bold;
+
+}
+header p {
+
+    color: #11365c;
+
+}
+
+/* ======================================
+   TARJETAS
+====================================== */
+header {
+    background-color: transparent;
+    background: rgba(255,255,255,0.92);
+    border-radius: 10px;
+    padding: 10px;
+
+}
+header .shadow {
+
+    background:
+    linear-gradient(
+        rgba(255,255,255,0.70),
+        rgba(255,255,255,0.70)
+    ),
+    url("/gestion-personal/img/istockphoto-1456825248-612x612.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    min-height: 250px;
+
+    color: #212529;
+
+}
+
+.card {
+
+    background-color: rgba(255,255,255,0.95);
+    border: none;
+    border-radius: 10px;
+
+}
+
+
+/* ======================================
+   EFECTO HOVER TARJETAS
+====================================== */
+
+.card:hover {
+    transform: translateY(-2px);
+    transition: 0.3s;
+}
+
+/* ======================================
+   BOTON AGREGAR
+====================================== */
+
+.btn-success {
+    font-weight: bold;
+}
+
+/* ======================================
+   TABLA
+====================================== */
+
+table {
+    background-color: white;
+}
+
+/* ======================================
+   ENCABEZADO TABLA
+====================================== */
+
+thead {
+    text-align: center;
+}
+
+/* ======================================
+   CELDAS
+====================================== */
+
+td,
+th {
+    vertical-align: middle;
+}
+
+/* ======================================
+   FOOTER
+====================================== */
+
+.footer-personalizado {
+
+    background-color: #212529;
+
+    color: white;
+
+    padding: 30px 0;
+
+    margin-top: 50px;
+
+    border-top: 4px solid #0d6efd;
+
+}
+
+.footer-personalizado h5 {
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+
+}
+
+.footer-personalizado p {
+
+    margin-bottom: 5px;
+
+}
+
+.footer-personalizado small {
+
+    color: #ced4da;
+
+}
+
+/* ======================================
+   RESPONSIVE
+====================================== */
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+}

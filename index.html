@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="gestion-personal/css/estilos.css">
+    <title>Gestion Personal</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-personalizado shadow">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">
+           Osorio Construcciones Ltda.
+        </a>
+
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menuPrincipal">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#registro">Registro</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#listado">Listado</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+    <header class="container mt-4 mb-4">
+        <div class="p-5 bg-light rounded shadow">
+            <h1>Sistema de Gestión de Personal</h1>
+            <p>
+                Sitio web para registrar y administrar trabajadores de una empresa del rubro de la construcción.
+            </p>
+        </div>
+    </header>
+
+    <main class="container mt-4">
+       <!-- TARJETA PRINCIPAL DEL FORMULARIO -->
+<div class="card shadow" id="registro">
+    <!-- ENCABEZADO DE LA TARJETA -->
+    <div class="card-header bg-primary text-white">
+        <!-- TITULO DEL FORMULARIO -->
+        <h3>Registro de Trabajadores</h3>
+    </div>
+    <!-- CUERPO DE LA TARJETA -->
+    <div class="card-body">
+        <!-- FORMULARIO PRINCIPAL -->
+        <form id="formulario">
+            <!-- FILA 1 -->
+            <div class="row">
+             <!-- CAMPO NOMBRE -->
+                <div class="col-md-6 mb-3">
+                  <label class="form-label"> Nombre</label><input type="text" id="nombre"class="form-control"> </div>                
+                <!-- CAMPO APELLIDO -->
+                <div class="col-md-6 mb-3"><label class="form-label">Apellido</label><input type="text" id="apellido" class="form-control"></div>
+            </div>
+            <!-- FILA 2 -->
+            <div class="row">
+                <!-- FECHA DE NACIMIENTO -->
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Fecha de Nacimiento</label><input type="date" id="fechaNacimiento" class="form-control"></div>
+                <!-- CORREO -->
+                <div class="col-md-6 mb-3"><label class="form-label"></label>Correo Electrónico</label><input type="email" id="correo" class="form-control"></div>
+            </div>
+            <!-- FILA 3 -->
+            <div class="row">
+                <!-- LISTA DESPLEGABLE DE CARGOS -->
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Cargo</label>
+                    <select
+                        id="cargo"
+                        class="form-select">
+                        <option value="">Seleccione un cargo</option>
+                        <option>Ingeniero</option>
+                        <option>Arquitecto</option>   
+                        <option>Supervisor</option>
+                        <option>Maestro</option>
+                        <option>Administrativo</option>
+                    </select>
+                </div>
+                <!-- FECHA DE INGRESO -->
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Fecha de Ingreso</label> <input type="date" id="fechaIngreso" class="form-control"></div>
+                </div>
+            <!-- BOTON PARA REGISTRAR -->
+            <button type="submit" class="btn btn-success">Agregar Trabajador</button>
+        </form>
+    </div>
+</div>
+    </main>
+    <div class="container mt-4">
+    <!-- TARJETA DE LISTADO -->
+<div class="card mt-4 shadow" id="listado">
+
+    <!-- TITULO DE LA TABLA -->
+    <div class="card-header bg-dark text-white">
+        <h3> Listado de Trabajadores</h3>
+        <p class="mb-0">Registro dinámico de trabajadores de la empresa.</p>
+    </div>
+    <!-- CUERPO DE LA TABLA -->
+    <div class="card-body">
+
+    <!-- TABLA RESPONSIVE -->
+    <div class="table-responsive">
+
+        <table
+            class="table table-striped table-hover table-bordered">
+
+            <!-- CABECERA -->
+            <thead class="table-secondary">
+                <tr>
+                    <th>Nombre</th>
+                    <th>Apellido</th>
+                    <th>Correo</th>
+                    <th>Cargo</th>
+                    <th>Fecha Ingreso</th>
+                    <th>Acción</th>
+                </tr>
+            </thead>
+
+            <!-- CUERPO DINÁMICO -->
+            <tbody id="tablaUsuarios">
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+    </div>
+</div>
+<!-- VIDEO DE PRESENTACIÓN -->
+<div class="container mt-4">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-danger text-white">
+            <h4>Video de Presentación</h4>
+        </div>
+
+        <div class="card-body text-center">
+
+            <p>
+                Puede visualizar el video de presentación
+                del proyecto en el siguiente enlace:
+            </p>
+
+            <a
+                href="https://youtu.be/cpqB-ZWHcZA"
+                target="_blank"
+                class="btn btn-danger">
+
+                Ver Video en YouTube
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- ======================================
+     FOOTER
+====================================== -->
+
+<footer class="footer-personalizado mt-5">
+
+    <div class="container text-center">
+
+        <h5>🏗️ Sistema de Gestión de Personal</h5>
+
+        <p>
+            Gestión y administración de trabajadores
+            para empresas constructoras.
+        </p>
+
+        <hr>
+
+        <p>
+            Desarrollado por Gabriel Osorio
+        </p>
+
+        <small>
+            Evaluación Taller de Tecnologías Web
+        </small>
+
+    </div>
+
+</footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- JavaScript propio -->
+    <script src="gestion-personal/js/script.js"></script>
+    
+</body>
+</html>
